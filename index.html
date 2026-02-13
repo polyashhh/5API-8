@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КТ №8. Органайзер задач с Drag & Drop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Доска задач</h1>
+        </header>
+        <div class="add-task-section">
+            <input type="text" id="taskInput" placeholder="Введите название задачи...">
+            <button id="addTaskBtn">➕ Добавить задачу</button>
+        </div>
+        <div class="board">
+            <div class="column" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2 class="column-title">To Do</h2>
+                <div class="column-content" id="todo-content"></div>
+            </div>
+            <div class="column" id="inprogress" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2 class="column-title">In Progress</h2>
+                <div class="column-content" id="inprogress-content"></div>
+            </div>
+            <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2 class="column-title">Done</h2>
+                <div class="column-content" id="done-content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
